@@ -1,6 +1,8 @@
-![Profile GIF](https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,50:a855f7,100:6366f1&height=220&section=header&text=Komal%20Giri&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20Engineer%20%C2%B7%20Building%20AI-powered%20products&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Komal Giri banner" />
+</p>
 
-<h1 align="center">Hi there 👋, I'm Komal Giri</h1>
+<h3 align="center">Hi there 👋, I'm Komal</h3>
 
 <p align="center">
   <a href="https://github.com/Komalgiri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D8D&center=true&vCenter=true&width=650&lines=Full-stack+Engineer+%7C+Team+Lead;React+%C2%B7+React+Native+%C2%B7+Node.js;Building+AI-powered+products;Build.+Learn.+Share.+Repeat." alt="Typing intro" /></a>
@@ -26,7 +28,7 @@
 
 I build full-stack products end to end, from the UI and APIs to the database, auth and deployment, and I enjoy adding AI where it genuinely helps people.
 
-- 🧑‍💼 Software Developer  at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
+- 🧑‍💼 **Software Developer → Team Lead** at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
 - 🌍 Previously interned with **VanTech Med** (Vancouver, Canada, remote) and **Uma Robotics**
 - 🎓 B.Tech in Computer Science & Engineering, Roorkee College of Engineering (CGPA 8.9)
 - 🎨 Also a graphic designer, so I care a lot about how things look and feel
@@ -98,7 +100,7 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
 
 ## 💼 Experience
 
-**Software Developer · Creditor Academy** *(May 2025 – Present)*
+**Software Developer → Team Lead · Creditor Academy** *(May 2025 – Present)*
 - Lead engineering work on the **Athena LMS** and the **Athena Stories** eBook app
 - Build responsive React interfaces and the REST APIs behind them
 - Shipped **gamification features** that boosted learner engagement
@@ -155,13 +157,19 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
 ### 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Komalgiri&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=Komalgiri&theme=radical&rank=SECRET,S,AAA,AA,A&column=-1&margin-w=12" alt="GitHub trophies" />
 </p>
 
 ### 🧩 LeetCode
 
 <p align="center">
   <a href="https://leetcode.com/KomalGiri789/"><img src="https://leetcard.jacoblin.cool/KomalGiri789?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats and heatmap" /></a>
+</p>
+
+### 🟩 Contribution chart
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/ff4d8d/Komalgiri" width="100%" alt="Contribution chart" />
 </p>
 
 ### 🐍 Contribution snake
@@ -177,4 +185,8 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
 
 <p align="center">
   💬 Open to <b>Full-stack, Frontend and AI product engineering</b> roles. Let's connect on <a href="https://www.linkedin.com/in/komal-giri">LinkedIn</a>!
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ff4d8d&height=120&section=footer" width="100%" alt="" />
 </p>
