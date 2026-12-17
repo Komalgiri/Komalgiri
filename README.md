@@ -1,3 +1,5 @@
+![Profile GIF](https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif)
+
 <h1 align="center">Hi there 👋, I'm Komal Giri</h1>
 
 <p align="center">
@@ -24,7 +26,7 @@
 
 I build full-stack products end to end, from the UI and APIs to the database, auth and deployment, and I enjoy adding AI where it genuinely helps people.
 
-- 🧑‍💼 **Software Developer → Team Lead** at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
+- 🧑‍💼 **Software Developer ** at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
 - 🌍 Previously interned with **VanTech Med** (Vancouver, Canada, remote) and **Uma Robotics**
 - 🎓 B.Tech in Computer Science & Engineering, Roorkee College of Engineering (CGPA 8.9)
 - 🎨 Also a graphic designer, so I care a lot about how things look and feel
@@ -96,7 +98,7 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
 
 ## 💼 Experience
 
-**Software Developer → Team Lead · Creditor Academy** *(May 2025 – Present)*
+**Software Developer · Creditor Academy** *(May 2025 – Present)*
 - Lead engineering work on the **Athena LMS** and the **Athena Stories** eBook app
 - Build responsive React interfaces and the REST APIs behind them
 - Shipped **gamification features** that boosted learner engagement
