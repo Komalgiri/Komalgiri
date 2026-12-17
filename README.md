@@ -1,152 +1,178 @@
-![Profile GIF](https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif)
-
 <h1 align="center">Hi there 👋, I'm Komal Giri</h1>
+
 <p align="center">
-💻 Software Developer | 📱 App & Web Enthusiast | 🌱 Machine Learning Explorer
+  <a href="https://github.com/Komalgiri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D8D&center=true&vCenter=true&width=650&lines=Full-stack+Engineer+%7C+Team+Lead;React+%C2%B7+React+Native+%C2%B7+Node.js;Building+AI-powered+products;Build.+Learn.+Share.+Repeat." alt="Typing intro" /></a>
 </p>
 
 <p align="center">
-I’m a <b>Software Developer</b> passionate about building scalable digital products and elegant user experiences.  
-Currently pursuing <b>B.Tech in Computer Science & Engineering</b> (CGPA 8.9) from <a href="https://www.rceroorkee.in/">Roorkee College of Engineering</a>.  
-Hands-on experience in <b>React Native, ReactJS, Node.js, Firebase, and MongoDB</b>.  
+  <img src="https://komarev.com/ghpvc/?username=Komalgiri&label=Profile%20views&color=ff4d8d&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Komalgiri?label=Followers&style=flat-square&color=ff4d8d" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Komalgiri?affiliations=OWNER&label=Stars&style=flat-square&color=ff4d8d" alt="Stars" />
 </p>
 
 <p align="center">
-Beyond code, I’m a <b>graphic & Adobe designer</b> blending creativity with technology.  
-I’ve interned internationally (Canada) and contributed to impactful projects in healthcare, robotics, and finance.  
-Excited about <b>AI, gamification, and community-driven tech</b>.
+  <a href="https://www.linkedin.com/in/komal-giri"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/KomalGiri789/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.kaggle.com/Komalgiri"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/komalgij2a2"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
+  <a href="https://www.hackerrank.com/komalgiri789"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+</p>
+
+---
+
+## 🙋‍♀️ About me
+
+I build full-stack products end to end, from the UI and APIs to the database, auth and deployment, and I enjoy adding AI where it genuinely helps people.
+
+- 🧑‍💼 **Software Developer → Team Lead** at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
+- 🌍 Previously interned with **VanTech Med** (Vancouver, Canada, remote) and **Uma Robotics**
+- 🎓 B.Tech in Computer Science & Engineering, Roorkee College of Engineering (CGPA 8.9)
+- 🎨 Also a graphic designer, so I care a lot about how things look and feel
+- 🌱 Currently exploring **AI agents, LLM-powered developer tools and gamification**
+- ✨ My mantra: *Build. Learn. Share. Repeat.*
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🪐 [OrbiVAI](https://github.com/Komalgiri/OrbiVAI)
+AI-assisted collaboration platform for small engineering teams. It connects GitHub activity to project **Pods**, generates AI development roadmaps, manages tasks and tracks team progress with developer rewards.
+
+`React` `TypeScript` `Express 5` `Prisma` `PostgreSQL` `GitHub OAuth` `Gemini`
+
+[🌐 Live demo](https://codepod-six.vercel.app) · [📦 Code](https://github.com/Komalgiri/OrbiVAI)
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 [StockVista](https://github.com/Komalgiri/StockVista)
+Equity research and fundamental analysis dashboard for Indian markets, covering **5,500+ NSE & BSE stocks**. It combines live Yahoo Finance data with a scraped and indexed research pipeline.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind` `Express 5` `SQLite`
+
+[🌐 Live demo](https://stock-vista-one.vercel.app) · [📦 Code](https://github.com/Komalgiri/StockVista)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💙 [Between](https://github.com/Komalgiri/Between)
+A mobile app for staying close to the people who matter, with private chat, a shared memories vault and daily moments, plus AI-assisted features.
+
+`React Native` `Expo` `Firebase` `Gemini`
+
+[📦 Code](https://github.com/Komalgiri/Between)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [PaletteVerse](https://github.com/Komalgiri/PaletteVerse)
+Interactive colour palette and brand-kit playground for designers and frontend devs. Explore curated palettes, build your own, pair fonts, check contrast and preview everything in live UI mockups.
+
+`React` `TypeScript` `Three.js` `Tailwind`
+
+[🌐 Live demo](https://palette-verse.vercel.app) · [📦 Code](https://github.com/Komalgiri/PaletteVerse)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🐣 [Tiny Komal](https://github.com/Komalgiri/komal-s-companion)
+A cute animated desktop companion that keeps you on track with tasks, reminders, daily progress and a Pomodoro focus timer. *(In active development.)*
+
+`Electron` `React` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+**Software Developer → Team Lead · Creditor Academy** *(May 2025 – Present)*
+- Lead engineering work on the **Athena LMS** and the **Athena Stories** eBook app
+- Build responsive React interfaces and the REST APIs behind them
+- Shipped **gamification features** that boosted learner engagement
+
+**Software Developer Intern · VanTech Med** *(Remote, Vancouver, Canada · Aug 2024 – Apr 2025)*
+- Built cross-platform Android and iOS features for a healthcare app
+- Worked on health-pattern analysis features to help users understand their health data
+
+**Software Developer Intern · Uma Robotics** *(Feb 2024 – Apr 2024)*
+- Ran 50+ software tests to improve system reliability
+- Built tooling that improved robotic task efficiency by **40%**
+
+---
+
+## 🛠️ Tech stack
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs,html,css" />
+
+**Mobile & Desktop**<br/>
+<img src="https://skillicons.dev/icons?i=react,androidstudio,electron" />
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,firebase,sqlite,django" />
+
+**Languages & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,java,git,github,vercel,figma" />
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Komalgiri&theme=radical" width="100%" alt="Profile details and contribution graph" />
 </p>
 
 <p align="center">
-✨ My mantra: <i>“Build. Learn. Share. Repeat.”</i>
-</p>
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/2646423/screenshots/5507196/computer.gif">
-
----
-
-## 💼 Professional Experience
-
-### **Software Developer** – Creditor Academy  
-*May 2025 – Present*  
-- Developed and optimized frontend interfaces using **ReactJS** with clean UI and responsive design.  
-- Built and integrated **REST APIs** for seamless frontend-backend data flow.  
-- Implemented **gamification features** to improve user engagement.  
-
-**Skills Developed:** ReactJS, Node.js, REST APIs, Frontend–Backend Integration, Gamification, UI/UX Design  
-
----
-
-### **Internship** – VanTech Med (Remote, Vancouver, BC)  
-*Aug 2024 – Apr 2025*  
-- Worked on **cross-platform Android & iOS app development** for healthcare.  
-- Developed features for **health pattern analysis** and solutions for medical issues.  
-
-**Skills Developed:** ReactJS, Android Studio, Firebase, Java, REST APIs, Figma  
-
----
-
-### **Internship** – Uma Robotics  
-*Feb 2024 – Apr 2024*  
-- Conducted **50+ software tests** to ensure reliability.  
-- Developed solutions that optimized robotic system usage, improving **task efficiency by 40%**.  
-
-**Skills Developed:** React Native, Node.js, MongoDB  
-
----
-
-## 🚀 Featured Projects
-
-**[Mentora](https://github.com/Komalgiri)** – Mental well-being & productivity app  
-- Mentor Support, Self-Care Resources, Mood Tracker & Chatbot.  
-- *Stack:* React Native, ReactJS, Firebase, Netlify  
-
-**[Stock Monitoring Platform](https://github.com/Komalgiri/Stock-Monitoring-Platform)**  
-- Dashboard with live updates for 100+ stocks & secure authentication.  
-- *Stack:* Python, TypeScript, HTML, CSS  
-
-**[Kid-Amy](https://github.com/Komalgiri/eLearning-KID-AMY)**  
-- E-learning platform offering skill-enhancement courses.  
-- *Stack:* HTML, CSS, JavaScript  
-
----
-
-## 🎓 Tools & Technologies
-
-### Programming Languages
-| C++ | Python | Java | DSA |
-| --- | --- | --- | --- |
-| <img src="https://cdn.svgporn.com/logos/c-plusplus.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/python.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/java.svg" width="50"> | <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="50"> |
-
-### Libraries / Frameworks
-| React JS | React Native | Node JS | Django | NumPy | Jupyter Notebook |
-| --- | --- | --- | --- | --- | --- |
-| <img src="https://cdn.svgporn.com/logos/react.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/react.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/nodejs.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/django.svg" width="50"> | <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="50"> | <img src="https://cdn.worldvectorlogo.com/logos/jupyter.svg" width="50"> |
-
-### Tools / Platforms
-| Figma | Canva | Jira | Firebase | UI/UX |
-| --- | --- | --- | --- | --- |
-| <img src="https://cdn.svgporn.com/logos/figma.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/canva.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/jira.svg" width="50"> | <img src="https://cdn.worldvectorlogo.com/logos/firebase-1.svg" width="50"> | <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/User_interface_design_icon.svg" width="50"> |
-
-### Databases
-| SQL | PostgreSQL | MongoDB |
-| --- | --- | --- |
-| <img src="https://cdn.svgporn.com/logos/mysql.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/postgresql.svg" width="50"> | <img src="https://cdn.svgporn.com/logos/mongodb.svg" width="50"> |
-
-### Soft Skills
-- Problem-solving  
-- Communication  
-- Team Collaboration  
-- Adaptability  
-
----
-
-## 📫 Connect with Me
-
-<p align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komal-giri)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com)  
-[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/KomalGiri789/)  
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-darkgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/komalgij2a2)  
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/komalgiri789?hr_r=1)  
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/Komalgiri)
-
-</p>
-
-
----
-## 📊 GitHub Stats & Activity Dashboard
-
-<p align="center">
-
-<!-- Main GitHub stats card -->
-<img src="https://github-readme-stats.vercel.app/api?username=Komalgiri&show_icons=true&theme=radical&count_private=true&hide_title=false" width="48%" />  
-
-<!-- Top languages card -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Komalgiri&layout=compact&theme=radical&hide=html,css" width="48%" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Komalgiri&show_icons=true&theme=radical&count_private=true&include_all_commits=true&hide_border=true&rank_icon=github" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Komalgiri&layout=compact&theme=radical&hide=html,css&langs_count=8&hide_border=true" height="170" alt="Top languages" />
 </p>
 
 <p align="center">
-
-<!-- GitHub Streak card -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Komalgiri&theme=radical&hide_border=false" width="48%" />  
-
-
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Komalgiri&theme=radical" width="32%" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Komalgiri&theme=radical" width="32%" alt="Most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Komalgiri&theme=radical&utcOffset=5.5" width="32%" alt="Productive time (IST)" />
 </p>
 
+### 🔥 Daily streak
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Komalgiri&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+</p>
 
+### 🏆 Trophies
 
-### 🚀 Featured Projects
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=Komalgiri&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+</p>
 
-| Project | Description | Tech Stack | GIF/Screenshot |
-| ------- | ----------- | ---------- | -------------- |
-| [Mentora](https://github.com/Komalgiri) | Mental well-being & productivity app | React Native, ReactJS, Firebase | ![Mentora Demo](link-to-gif.gif) |
-| [Stock Monitoring Platform](https://github.com/Komalgiri/Stock-Monitoring-Platform) | Real-time stock dashboard | Python, TypeScript, HTML, CSS | ![Stock Demo](link-to-gif.gif) |
-| [Kid-Amy](https://github.com/Komalgiri/eLearning-KID-AMY) | E-learning platform | HTML, CSS, JavaScript | ![Kid-Amy Demo](link-to-gif.gif) |
+### 🧩 LeetCode
 
-[![Inspirational Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quoteCategory=technology,success,motivation)](https://github.com/piyushsuthar/github-readme-quotes)
+<p align="center">
+  <a href="https://leetcode.com/KomalGiri789/"><img src="https://leetcard.jacoblin.cool/KomalGiri789?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats and heatmap" /></a>
+</p>
 
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Komalgiri/Komalgiri/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Komalgiri/Komalgiri/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  💬 Open to <b>Full-stack, Frontend and AI product engineering</b> roles. Let's connect on <a href="https://www.linkedin.com/in/komal-giri">LinkedIn</a>!
+</p>
