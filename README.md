@@ -26,7 +26,7 @@
 
 I build full-stack products end to end, from the UI and APIs to the database, auth and deployment, and I enjoy adding AI where it genuinely helps people.
 
-- 🧑‍💼 **Software Developer ** at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
+- 🧑‍💼 Software Developer  at **Creditor Academy**, working on the Athena LMS and the Athena Stories eBook app
 - 🌍 Previously interned with **VanTech Med** (Vancouver, Canada, remote) and **Uma Robotics**
 - 🎓 B.Tech in Computer Science & Engineering, Roorkee College of Engineering (CGPA 8.9)
 - 🎨 Also a graphic designer, so I care a lot about how things look and feel
