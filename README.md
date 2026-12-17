@@ -166,11 +166,6 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
   <a href="https://leetcode.com/KomalGiri789/"><img src="https://leetcard.jacoblin.cool/KomalGiri789?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats and heatmap" /></a>
 </p>
 
-### 📈 Contribution graph
-
-<p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=Komalgiri&bg_color=0d1117&color=c3b1e1&line=b5ead7&point=a7c7e7&area=true&area_color=a7c7e7&hide_border=true&custom_title=Komal%27s%20contribution%20graph" width="100%" alt="Contribution graph" />
-</p>
 
 ### 😂 Dev joke of the visit
 
