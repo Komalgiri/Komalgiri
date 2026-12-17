@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,50:a855f7,100:6366f1&height=220&section=header&text=Komal%20Giri&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20Engineer%20%C2%B7%20Building%20AI-powered%20products&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Komal Giri banner" />
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="600" alt="Girl coding on her laptop" />
 </p>
 
-<h3 align="center">Hi there 👋, I'm Komal</h3>
+<h1 align="center">Hi there 👋, I'm Komal Giri</h1>
 
 <p align="center">
-  <a href="https://github.com/Komalgiri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4D8D&center=true&vCenter=true&width=650&lines=Full-stack+Engineer+%7C+Team+Lead;React+%C2%B7+React+Native+%C2%B7+Node.js;Building+AI-powered+products;Build.+Learn.+Share.+Repeat." alt="Typing intro" /></a>
+  <a href="https://github.com/Komalgiri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C6FB0&center=true&vCenter=true&width=650&lines=Full-stack+Engineer+%7C+Team+Lead;React+%C2%B7+React+Native+%C2%B7+Node.js;Building+AI-powered+products;Build.+Learn.+Share.+Repeat." alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -154,10 +154,10 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
   <img src="https://streak-stats.demolab.com/?user=Komalgiri&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
 </p>
 
-### 🏆 Trophies
+### 🖥️ Boot sequence
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Komalgiri&theme=radical&rank=SECRET,S,AAA,AA,A&column=-1&margin-w=12" alt="GitHub trophies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=500&color=B5EAD7&background=0D1117FF&multiline=true&repeat=true&width=640&height=200&lines=%24+npx+komal-giri;%E2%9C%94+Full-stack+Engineer+%C2%B7+Team+Lead+%40+Creditor+Academy;%E2%9C%94+Shipping+OrbiVAI%2C+StockVista+%26+PaletteVerse;%E2%9C%94+Exploring+AI+agents+%26+LLM+dev+tools;%E2%9C%94+Designer+at+heart+%F0%9F%8E%A8;%3E+Ready+to+build+something+cool+together%3F+%F0%9F%9A%80" alt="Animated terminal intro" />
 </p>
 
 ### 🧩 LeetCode
@@ -166,27 +166,29 @@ A cute animated desktop companion that keeps you on track with tasks, reminders,
   <a href="https://leetcode.com/KomalGiri789/"><img src="https://leetcard.jacoblin.cool/KomalGiri789?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats and heatmap" /></a>
 </p>
 
-### 🟩 Contribution chart
+### 📈 Contribution graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ff4d8d/Komalgiri" width="100%" alt="Contribution chart" />
+  <img src="https://activity-graph.vercel.app/graph?username=Komalgiri&bg_color=0d1117&color=c3b1e1&line=b5ead7&point=a7c7e7&area=true&area_color=a7c7e7&hide_border=true&custom_title=Komal%27s%20contribution%20graph" width="100%" alt="Contribution graph" />
 </p>
 
-### 🐍 Contribution snake
+### 😂 Dev joke of the visit
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Komalgiri/Komalgiri/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Komalgiri/Komalgiri/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
+  <img src="https://readme-jokes.vercel.app/api?bgColor=%230d1117&textColor=%23c3b1e1&aColor=%23b5ead7&borderColor=%23a7c7e7" alt="Random developer joke" />
 </p>
 
 ---
+
+<p align="center">
+  <i>“First, solve the problem. Then, write the code.”</i><br/>
+  <sub>— John Johnson</sub>
+</p>
 
 <p align="center">
   💬 Open to <b>Full-stack, Frontend and AI product engineering</b> roles. Let's connect on <a href="https://www.linkedin.com/in/komal-giri">LinkedIn</a>!
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ff4d8d&height=120&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b5ead7,50:c3b1e1,100:a7c7e7&height=120&section=footer" width="100%" alt="" />
 </p>
